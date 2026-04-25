@@ -1,0 +1,21 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+
+float f2(float x) {
+    return 2 * pow(x, 3) + 4 * pow(x, 2) - 1;
+}
+
+int main(int argc, char *argv[]) {
+    if (argc < 2) {
+        printf("entrez la valeur de x\n");
+        return 1;
+    }
+
+    float x = atof(argv[1]);
+    float réponse = f2(x);
+
+    printf("f(%.0f) = %.2f\n", x, réponse);
+
+    return 0;
+}
